@@ -24,7 +24,7 @@ c.Linux için:
 *TAR.GZ dosyasını indirebilirsiniz.
 ⚠️ Grafik (Swing) Uyarısı: Dosyayı indirirken yanında "Headless" yazan paketleri kesinlikle seçmemelisiniz. Headless paketlerde ekran kartı desteği olmadığı için uygulamanın Java Swing arayüzüleri açılmaz, hata verir.
 
-3-İsterseniz bunu Adoptium'da değil de https://www.oracle.com/java/technologies/javase/jdk21-archive-downloads.html arama motorunu bu kopyala yapıştır yaparak Java SE Development Kit 21.0.12 indirme sayfasına giderek bilgisayarınıza uygun indirme seçeneğine tıklayıp inndirip, jdk 21.0.12'nin kurulumunu tamamlayıp jar dosyasına çift tıklayıp kullanmaya başlayabilirsiniz.
+3-İsterseniz bunu Adoptium'da değil de https://www.oracle.com/java/technologies/javase/jdk21-archive-downloads.html arama motorunu bu kopyala yapıştır yaparak Java SE Development Kit 21.0.12 indirme sayfasına giderek bilgisayarınıza uygun indirme seçeneğine tıklayıp inndirip, jdk 21.0.12'nin kurulumunu tamamlayıp jar dosyasına çift tıklayıp kullanmaya başlayabilirsiniz veya https://adoptium.net/temurin/releases?version=21&os=any&arch=any bu siteye tekrar gidin ve jdk bölümlerini seçin, indirin ve kurulumunu yapın ve jara çift tıklayarak uygulamayı kullanmaya başlayın.
 
 Dosyaların kurulumlarını tamamladıktan sonra veya saydıklarımdan veya sizlere önerdiğim dosyalardan herhangi birisi bilgisayarınızda varsa
-jara çift tıklayarak açabilirsiniz. Herhangi bir sorunla karşılaşırsanız Issues kısmına yazmayı unutmayın. Şimdiden iyi kullanışlar.
+jara çift tıklayarak açabilirsiniz. Herhangi bir sorunla karşılaşırsanız projenin Issues kısmına yazmayı unutmayın. Şimdiden iyi kullanışlar.
